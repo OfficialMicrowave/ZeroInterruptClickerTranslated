@@ -44,7 +44,7 @@ flowchart LR
 ## 环境要求与构建方法
 
 ### 运行环境
-- **系统版本**：Android 8.0 及以上（`minSdk = 26`，`targetSdk = 35`），推荐 Android 12+ 以体验完整 Material You 动态取色。部分联想平板设备由于坐标映射错误需要把注入后端切换成hybrid才能正常使用（实验室>版本号>硬件监控>注入后端），部分华为设备（非 Root）由于对 Shizuku做了防触控窃听限制，在shizuku方案下不可用
+- **系统版本**：Android 8.0 及以上（`minSdk = 26`，`targetSdk = 35`），推荐 Android 12+ 以体验完整 Material You 动态取色。
 - **前置权限与建议配置**：
   1. 悬浮窗显示权限（`SYSTEM_ALERT_WINDOW`）；
   2. 已安装并激活 **Shizuku**（无线调试 / ADB 模式或 Root 模式均可），并对本应用授权；
